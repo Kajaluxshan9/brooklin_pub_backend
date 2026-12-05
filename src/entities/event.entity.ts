@@ -58,6 +58,12 @@ export class Event {
   @Column({ nullable: true })
   ticketLink: string;
 
+  @Column({ default: false })
+  showInPopup: boolean;
+
+  @Column({ type: 'varchar', nullable: true })
+  popupButtonText: string | null;
+
   @CreateDateColumn({ type: 'timestamp', default: () => 'CURRENT_TIMESTAMP' })
   createdAt: Date;
 

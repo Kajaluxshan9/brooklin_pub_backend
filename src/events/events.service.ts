@@ -32,6 +32,8 @@ export class EventsService {
       imageUrls: createEventDto.imageUrls || [],
       isActive: createEventDto.isActive !== false,
       ticketLink: createEventDto.ticketLink || null,
+      showInPopup: createEventDto.showInPopup === true,
+      popupButtonText: createEventDto.popupButtonText || null,
     });
     const savedEvent = await this.eventRepository.save(event);
 

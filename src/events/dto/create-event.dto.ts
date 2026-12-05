@@ -57,4 +57,12 @@ export class CreateEventDto {
   @IsUrl({}, { message: 'ticketLink must be a valid URL' })
   @IsOptional()
   ticketLink?: string;
+
+  @IsBoolean()
+  @IsOptional()
+  showInPopup?: boolean;
+
+  @IsString()
+  @IsOptional()
+  popupButtonText?: string;
 }
